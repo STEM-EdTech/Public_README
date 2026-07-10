@@ -1,19 +1,19 @@
-Hi there, we’re STEM-ED 👋
+Hi there, we're STEM-Ed.Tech 👋
 Building the AI Infrastructure for the Future of STEM Education
 
-STEM-ED is an AI orchestrator and teaching companion designed for real classrooms—not generic chatbot workflows.
+STEM-Ed.Tech is an AI orchestrator and teaching companion designed for real classrooms—not generic chatbot workflows.
 We help teachers design, adapt, and deliver curriculum-aligned STEM learning, while supporting students with guided, context-aware AI assistance that stays consistent across an entire unit.
 
 ***
 
 ## Why this exists
-Teachers and students are already using AI, but most tools aren’t built around curriculum, pedagogy, or classroom realities.
+Teachers and students are already using AI, but most tools aren't built around curriculum, pedagogy, or classroom realities.
 LLMs also struggle with long-running, multi-step instructional plans and can drift when a unit spans multiple lessons, objectives, and learner needs.
-STEM-ED its working to add structure, context, and accountability so that AI stays aligned from planning to assessment.
+STEM-Ed.Tech is working to add structure, context, and accountability so that AI stays aligned from planning to assessment.
 
 ***
 
-## 🚀 What we’re building
+## 🚀 What we're building
 An AI-as-a-Service platform combined with an LMS foundation, purpose-built for STEM teaching and learning workflows.
 
 ### Core capabilities
@@ -38,17 +38,17 @@ Built with enterprise-grade expectations for security, performance, and interope
 ## 🔭 Roadmap
 - Alpha (current): Teacher-controlled lesson planning, structured content generation, and review/approval workflows.
 - Beta: Student-facing AI support with guided reasoning and classroom-appropriate boundaries.
-- V1: Full “classroom orchestrator” that uses learning signals to improve the next instructional cycle.
+- V1: Full "classroom orchestrator" that uses learning signals to improve the next instructional cycle.
 
 ***
 
 ## 🤝 Get involved
-STEM-ED is working with early users to build the next generation of AI-powered learning tools grounded in pedagogy—not hype.
+STEM-Ed.Tech is working with early users to build the next generation of AI-powered learning tools grounded in pedagogy—not hype.
 
 ### For developers
 Interested in collaborating on:
 - Orchestration for long-running educational workflows (units, constraints, continuity).
-- RAG systems with curriculum-aligned retrieval and “plan persistence.”
+- RAG systems with curriculum-aligned retrieval and "plan persistence."
 - Interoperability (LTI 1.3, APIs) and school-friendly data flows.
 
 ### For educators & schools
